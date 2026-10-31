@@ -19,5 +19,3 @@ python 01_bai1_logistic_numpy.py
 python 02_bai2_softmax_numpy.py
 python 03_bai3_scikit_learn.py
 ```
-
-Tham khảo: [MNIST](https://github.com/cvdfoundation/mnist), [bài thực hành Buoi_2](https://github.com/nguyennam22032006-del/TH_DS102.R11.2/tree/main/Buoi_2).
