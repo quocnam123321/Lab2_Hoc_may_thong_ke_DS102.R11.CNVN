@@ -1,7 +1,7 @@
 # Dữ liệu MNIST
 
-Chạy notebook `00_chuan_bi_du_lieu_MNIST.ipynb` để tải dữ liệu từ nguồn trong đề, sau đó tạo `mnist.npz`.
+Chạy `python 00_chuan_bi_du_lieu_MNIST.py` để tải MNIST và tạo `mnist.npz`.
 
-Giữ nguyên tập 60.000 ảnh train và 10.000 ảnh test. Các notebook mô hình chia pixel cho 255.0, không chia lại tập dữ liệu.
+Hàm `load_data()` trong `data_preprocessing.py` đọc dữ liệu và chia pixel cho 255. Dùng `load_data(binary=True)` để chỉ lấy chữ số 0 và 1.
 
-Các file nén và `mnist.npz` được bỏ qua trong Git để repository gọn hơn. Khi tải bài từ GitHub, cần Internet trong lần chạy notebook 00 đầu tiên.
+Giữ nguyên 60.000 ảnh train và 10.000 ảnh test. Dữ liệu tải về được bỏ qua trong Git.
